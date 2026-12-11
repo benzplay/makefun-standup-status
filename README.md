@@ -1,5 +1,7 @@
 # Standup Status: The AI Agent One-Liner
 
+[![make.fun](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415) [![rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/benzplay/makefun-standup-status/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415) [![reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/benzplay/makefun-standup-status/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+
 - Bounty: https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415
 - Prize: $2, 1 paid place(s). Entry fee: $0, verified free
   (`entry_fee: null` in the requirements API, 12 Dec 2026).
