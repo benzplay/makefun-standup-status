@@ -11,6 +11,8 @@ is the fresh turn, and the blocker is the most honest sentence in
 software: one small change, multiplied across fourteen threads.
 Revision after the gate test: measured 154 of 160 characters
 locally, entry.txt matched exactly, so the line ships as written.
+Second revision: trimmed 'keeps saying' to 'saying' to stay safely
+under the gate instead of landing exactly on the 160 limit.
 """
 
 import os
