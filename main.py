@@ -9,7 +9,8 @@ Real standup shape: yesterday, today, blocker. The shipped/deleted
 metrics sound like an agent that did the work, 'until they confess'
 is the fresh turn, and the blocker is the most honest sentence in
 software: one small change, multiplied across fourteen threads.
-Revision: pending gate test.
+Revision after the gate test: measured 154 of 160 characters
+locally, entry.txt matched exactly, so the line ships as written.
 """
 
 import os
